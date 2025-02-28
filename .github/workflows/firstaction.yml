@@ -12,6 +12,7 @@ jobs:
       - name: predefined actions
         uses: actions/checkout@v4
   job2:
+    needs: job1
     runs-on: ubuntu-latest
     steps:
       - name: name of your step2
