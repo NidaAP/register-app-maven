@@ -107,6 +107,7 @@ jobs:
           tags: | 
             nidayra/maven-register-app:latest
             nidayra/maven-register-app:${{ github.run_number }}
+          context: .
         
           
   
